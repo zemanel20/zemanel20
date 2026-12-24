@@ -4,7 +4,7 @@
 
 Sou consultor independente de SharePoint e Microsoft 365, na região de Lisboa. Crio intranets e web parts em SharePoint Framework (SPFx) e migro conteúdos para o SharePoint Online.
 
-Já fiz mais de quatro projetos de intranet e continuei a trabalhar neles depois da entrega, com suporte, novas funcionalidades e migrações. Também posso pegar numa intranet que outra equipa montou. [Como trato do suporte](https://josegouveiafernandes.com/pt/servicos/suporte-sharepoint/)
+Trabalho há cinco anos com SharePoint Online e SharePoint Server. Nesse tempo participei em mais de 20 projetos, uns de desenvolvimento novo e outros de suporte. Mais de quatro foram intranets, e continuei a trabalhar nelas depois da entrega, com novas funcionalidades e migrações. Também posso pegar numa intranet que outra equipa montou. [Como trato do suporte](https://josegouveiafernandes.com/pt/servicos/suporte-sharepoint/)
 
 Trabalho à distância, em português e inglês, com equipas de TI e com consultoras.
 

@@ -4,7 +4,7 @@
 
 I’m an independent SharePoint and Microsoft 365 consultant based near Lisbon. I build intranets and SharePoint Framework (SPFx) web parts, and I migrate content to SharePoint Online.
 
-I’ve delivered more than four intranet projects and kept working on them after launch, with support, new features and migrations. I can also take over an intranet that another team built. [How I handle support](https://josegouveiafernandes.com/en/services/sharepoint-support/)
+I’ve spent five years working with SharePoint Online and SharePoint Server. In that time I’ve worked on more than 20 projects, some new development and some support. More than four were intranets, and I kept working on them after launch, adding features and running migrations. I can also take over an intranet that another team built. [How I handle support](https://josegouveiafernandes.com/en/services/sharepoint-support/)
 
 I work remotely in English and Portuguese, directly with IT teams or alongside consultancies.
 
